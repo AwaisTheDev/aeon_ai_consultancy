@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aeon AI Consulting — Bespoke AI systems for modern businesses</title>
+  <meta name="description" content="Aeon designs and builds custom AI systems that connect your tools, automate workflows, and help your team operate with less friction. Book an AI strategy call." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Vercel Web Analytics + Speed Insights (active once enabled in the Vercel project) -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body>
+
+<!-- ============ SIDE PANEL ============ -->
+<aside class="panel" id="sidePanel" aria-hidden="true">
+  <button class="panel__close" id="sidePanelClose" aria-label="Close">&times;</button>
+  <a href="#top" class="panel__logo"><img src="assets/images/logo-aeon.png" alt="Aeon AI Consulting" /></a>
+  <div class="panel__block">
+    <h6>Aeon AI Consulting</h6>
+    <p>Bespoke AI systems for modern businesses.</p>
+  </div>
+  <div class="panel__block">
+    <h6>Contact</h6>
+    <p><a href="#strategy">Book a Strategy Call</a></p>
+  </div>
+  <div class="panel__socials">
+    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<!-- ============ MOBILE NAV ============ -->
+<nav class="mnav" id="mobileNav" aria-hidden="true">
+  <button class="mnav__close" id="mobileNavClose" aria-label="Close">&times;</button>
+  <ul>
+    <li><a class="mnav__link" href="#top">Aeon AI</a></li>
+    <li><a class="mnav__link" href="#solutions">Solutions</a></li>
+    <li><a class="mnav__link" href="#how-it-works">How It Works</a></li>
+    <li><a class="mnav__link" href="#why-aeon">Why Aeon</a></li>
+    <li><a class="mnav__link" href="#use-cases">Use Cases</a></li>
+    <li><a class="mnav__link" href="#faq">FAQ</a></li>
+    <li><a class="mnav__link" href="#strategy">Book a Strategy Call</a></li>
+  </ul>
+</nav>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr">
+  <div class="hdr__bar hdr__bar--left">
+    <button class="burger" id="sidePanelOpen" aria-label="Open panel"><span></span><span></span></button>
+    <a href="#top" class="hdr__logo"><img src="assets/images/logo-aeon.png" alt="Aeon AI Consulting" /></a>
+  </div>
+  <div class="hdr__bar hdr__bar--right">
+    <ul class="nav">
+      <li class="nav__item is-active"><a href="#top">Aeon AI</a></li>
+      <li class="nav__item"><a href="#solutions">Solutions</a></li>
+      <li class="nav__item"><a href="#how-it-works">How It Works</a></li>
+      <li class="nav__item"><a href="#why-aeon">Why Aeon</a></li>
+      <li class="nav__item"><a href="#use-cases">Use Cases</a></li>
+      <li class="nav__item"><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#strategy" class="btn btn--grad">Book a Strategy Call</a>
+    <button class="burger burger--nav" id="mobileNavOpen" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ GREY SHELL (hero → solutions) ============ -->
+<div class="shell" id="top">
+
+  <!-- 01 HERO -->
+  <section class="hero">
+    <div class="hero__slide is-active" style="background-image:url('assets/images/hero-bg-3.jpg')">
+      <div class="hero__inner hero__inner--split">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">Bespoke AI systems for modern businesses</p>
+          <h1 class="hero__title">AI infrastructure built around your business.</h1>
+          <p>We design and build custom AI systems that connect your tools, automate workflows, and help your team operate with less friction.</p>
+          <p>AI agents, end-to-end automations, custom CRMs, dashboards, internal tools, and custom AI software — engineered around the way you actually work.</p>
+          <div class="hero__ctas">
+            <a href="#strategy" class="btn btn--teal">Book an AI Strategy Call
+              <svg class="ico-arrow" viewBox="0 0 40 8" aria-hidden="true"><path d="M0 4h36M32 1l4 3-4 3" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            </a>
+            <a href="#solutions" class="btn btn--ghost btn--ghost-on-dark">Explore What We Build
+              <svg class="ico-diag" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            </a>
+          </div>
+        </div>
+        <aside class="hero__system" aria-label="Your AI operating layer">
+          <p class="hero__system-label">Your AI operating layer</p>
+          <h2 class="hero__system-title">Custom AI infrastructure</h2>
+          <p class="hero__system-lede">Built around your workflows, data, people, and existing systems — not a generic template.</p>
+          <ol class="hero__flow">
+            <li>
+              <span class="hero__flow-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 21V9l9-6 9 6v12" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 21v-8h6v8" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="hero__flow-body">
+                <span class="hero__flow-step">01</span>
+                <strong>Your business</strong>
+              </span>
+            </li>
+            <li>
+              <span class="hero__flow-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h6v4H4V7Zm10 0h6v4h-6V7ZM9 13h6v4H9v-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11v2m10-2v2m-5 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="hero__flow-body">
+                <span class="hero__flow-step">02</span>
+                <strong>Workflows + data</strong>
+              </span>
+            </li>
+            <li>
+              <span class="hero__flow-ico hero__flow-ico--accent" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="hero__flow-body">
+                <span class="hero__flow-step">03</span>
+                <strong>Aeon AI systems</strong>
+              </span>
+            </li>
+            <li>
+              <span class="hero__flow-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 17V7m5 10V10m5 7V5m5 12v-8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 19h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="hero__flow-body">
+                <span class="hero__flow-step">04</span>
+                <strong>Smarter operations</strong>
+              </span>
+            </li>
+          </ol>
+          <ul class="hero__pillars">
+            <li>
+              <span class="pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4 4 8v8l8 4 8-4V8l-8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 12v8M4.5 8.5 12 12l7.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              <span class="hero__pillar-kicker">Approach</span>
+              <strong>Bespoke</strong>
+              <span>Built for your business</span>
+            </li>
+            <li>
+              <span class="pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="7" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="17" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M9.1 11.2 14.9 8.1M9.1 12.8l5.8 3.1" stroke="currentColor" stroke-width="1.6"/></svg></span>
+              <span class="hero__pillar-kicker">Systems</span>
+              <strong>Connected</strong>
+              <span>Works across your existing tools</span>
+            </li>
+            <li>
+              <span class="pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 15l4-5 3 3 5-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h4v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="hero__pillar-kicker">Outcome</span>
+              <strong>Less friction</strong>
+              <span>Less manual work. Better visibility.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 THE OPPORTUNITY -->
+  <section class="opportunity" id="opportunity">
+    <div class="wrap">
+      <h2 class="h2 h2--wide"><span class="sub">the_opportunity</span>Most businesses are using AI. Few have built it into the business.</h2>
+      <p class="lead">Another chatbot or standalone subscription rarely changes how a company operates. The bigger opportunity is connecting intelligence directly to the workflows, systems, and information your team already uses.</p>
+      <div class="opportunity__grid">
+        <div class="panel-card">
+          <p class="opportunity__kicker">
+            <span class="kicker-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            Where friction lives
+          </p>
+          <ul class="pain">
+            <li>Copying information between systems</li>
+            <li>Manual lead qualification and follow-up</li>
+            <li>Searching across emails, docs, and spreadsheets</li>
+            <li>Repetitive reporting and admin</li>
+          </ul>
+        </div>
+        <div class="panel-card panel-card--stack">
+          <div>
+            <p class="opportunity__kicker">
+              <span class="kicker-ico kicker-ico--grad" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              What connected AI can do
+            </p>
+            <ul class="feat">
+              <li>Move data automatically</li>
+              <li>Execute multi-step workflows</li>
+              <li>Surface the right information</li>
+              <li>Keep systems updated</li>
+              <li>Trigger the next action</li>
+            </ul>
+          </div>
+          <div>
+            <p class="opportunity__kicker">
+              <span class="kicker-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17V7m5 10V10m5 7V5m5 12v-8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              The business result
+            </p>
+            <ul class="pain">
+              <li>Faster operations</li>
+              <li>Less low-value work</li>
+              <li>Better decisions with better visibility</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="opportunity__manifesto">AI should do more than answer questions. It should work inside your business.</p>
+      <div class="shift">
+        <p class="opportunity__kicker">The shift</p>
+        <div class="shift__grid">
+          <article class="shift__item">
+            <span class="shift__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <span class="shift__num">01</span>
+            <h6>Tool</h6>
+            <p>Standalone AI answers a question.</p>
+          </article>
+          <article class="shift__item">
+            <span class="shift__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 8h6v4H4V8Zm10 0h6v4h-6V8ZM9 14h6v4H9v-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 12v2m10-2v2m-5 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <span class="shift__num">02</span>
+            <h6>Workflow</h6>
+            <p>AI connects to the process.</p>
+          </article>
+          <article class="shift__item">
+            <span class="shift__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="7" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="2.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="17" r="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M9.3 11.1 14.7 8M9.3 12.9l5.4 3.1" stroke="currentColor" stroke-width="1.6"/></svg></span>
+            <span class="shift__num">03</span>
+            <h6>System</h6>
+            <p>Data, tools, and actions work together.</p>
+          </article>
+          <article class="shift__item">
+            <span class="shift__ico shift__ico--accent" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 19V9l6-4 6 4v10" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 19v-5h4v5" stroke="currentColor" stroke-width="1.6"/></svg></span>
+            <span class="shift__num">04</span>
+            <h6>Infrastructure</h6>
+            <p>Intelligence becomes part of operations.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 WHAT WE BUILD -->
+  <section class="services" id="solutions">
+    <div class="wrap">
+      <h2 class="h2 h2--wide"><span class="sub">_solutions</span>We build the AI systems behind better businesses.</h2>
+      <p class="lead">Aeon combines AI, automation, software development, systems integration, and business strategy to build around how your company actually operates.</p>
+      <p class="sol__kicker">Custom systems, not another software subscription</p>
+      <div class="services__grid services__grid--six">
+        <article class="svc">
+          <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.5-3.5 4-5 7-5s5.5 1.5 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M17.5 7.5c1.2.4 2 1.5 2 2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+          <h6>AI Agents</h6>
+          <p>Digital workers for real processes.</p>
+          <ul class="svc__list">
+            <li>Sales + prospecting</li>
+            <li>Support + service</li>
+            <li>Research + analysis</li>
+            <li>Operations + knowledge</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 7h5v5H5V7Zm9 5h5v5h-5v-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 9.5h4M14 14.5H7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+          <h6>Workflow Automation</h6>
+          <p>Work moves forward automatically.</p>
+          <ul class="svc__list">
+            <li>Lead intake + routing</li>
+            <li>Onboarding</li>
+            <li>Reporting + updates</li>
+            <li>Documents + approvals</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+          <h6>Custom AI CRMs</h6>
+          <p>Sales software built around your process.</p>
+          <ul class="svc__list">
+            <li>Lead qualification</li>
+            <li>Contact enrichment</li>
+            <li>Pipeline automation</li>
+            <li>Follow-up workflows</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17V9l4 4 4-6 4 5 4-3v8H4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <h6>Dashboards + BI</h6>
+          <p>One view of the metrics that matter.</p>
+          <ul class="svc__list">
+            <li>Centralized KPIs</li>
+            <li>Live operational views</li>
+            <li>Change detection</li>
+            <li>Executive reporting</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 8h10M7 12h10M7 16h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <h6>Internal AI Tools</h6>
+          <p>AI that understands your business.</p>
+          <ul class="svc__list">
+            <li>Knowledge assistants</li>
+            <li>SOP copilots</li>
+            <li>Proposal + reporting tools</li>
+            <li>Document systems</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 8h8v8H8V8Z" stroke="currentColor" stroke-width="1.6"/><path d="M5 12H3m18 0h-2M12 5V3m0 18v-2M6.5 6.5 5 5m13 13-1.5-1.5M17.5 6.5 19 5M5 19l1.5-1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+          <h6>Custom Software</h6>
+          <p>Build what off-the-shelf cannot.</p>
+          <ul class="svc__list">
+            <li>Workflow-specific apps</li>
+            <li>Internal platforms</li>
+            <li>Connected operating layers</li>
+            <li>Net-new products</li>
+          </ul>
+        </article>
+      </div>
+      <div class="pipeline pipeline--footer pipeline--cards" aria-label="Aeon system path">
+        <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Your workflows</span>
+        <span class="pipeline__arrow" aria-hidden="true">→</span>
+        <span class="pipeline__node pipeline__node--accent"><span class="pipeline__dot" aria-hidden="true"></span>Aeon AI systems</span>
+        <span class="pipeline__arrow" aria-hidden="true">→</span>
+        <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Connected operations</span>
+        <span class="pipeline__arrow" aria-hidden="true">→</span>
+        <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Business leverage</span>
+      </div>
+      <a href="#strategy" class="btn btn--ghost">Tell Us What You Want to Automate
+        <svg class="ico-diag" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+      </a>
+    </div>
+  </section>
+
+</div><!-- /shell -->
+
+<!-- 04 HOW IT WORKS -->
+<section class="how" id="how-it-works">
+  <div class="wrap">
+    <h2 class="h2 h2--wide"><span class="sub">how_it_works</span>From opportunity to operating system.</h2>
+    <p class="lead lead--how">You bring the business problem. We architect the right system. You do not need a technical spec or an AI roadmap.</p>
+    <div class="how__grid how__grid--four">
+      <article class="step step--card">
+        <span class="step__num">01</span>
+        <h6>Discover</h6>
+        <ul class="step__list">
+          <li>Learn workflows + systems</li>
+          <li>Find friction + bottlenecks</li>
+          <li>Prioritize highest-value opportunities</li>
+        </ul>
+      </article>
+      <article class="step step--card">
+        <span class="step__num">02</span>
+        <h6>Architect</h6>
+        <ul class="step__list">
+          <li>Map the workflow</li>
+          <li>Define integrations + controls</li>
+          <li>Choose the right AI + software approach</li>
+        </ul>
+      </article>
+      <article class="step step--card">
+        <span class="step__num">03</span>
+        <h6>Build</h6>
+        <ul class="step__list">
+          <li>Develop agents + automations</li>
+          <li>Connect data + tools</li>
+          <li>Create interfaces + dashboards</li>
+          <li>Test the working system</li>
+        </ul>
+      </article>
+      <article class="step step--card">
+        <span class="step__num">04</span>
+        <h6>Deploy + Optimize</h6>
+        <ul class="step__list">
+          <li>Test the end-to-end process</li>
+          <li>Launch with your team</li>
+          <li>Expand as the business evolves</li>
+        </ul>
+      </article>
+    </div>
+    <div class="pipeline pipeline--footer pipeline--cards" aria-label="Delivery model">
+      <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Discover</span>
+      <span class="pipeline__arrow" aria-hidden="true">→</span>
+      <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Architect</span>
+      <span class="pipeline__arrow" aria-hidden="true">→</span>
+      <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Build</span>
+      <span class="pipeline__arrow" aria-hidden="true">→</span>
+      <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Deploy</span>
+      <span class="pipeline__arrow" aria-hidden="true">→</span>
+      <span class="pipeline__node"><span class="pipeline__dot" aria-hidden="true"></span>Optimize</span>
+      <span class="pipeline__arrow" aria-hidden="true">→</span>
+      <span class="pipeline__node pipeline__node--accent"><span class="pipeline__dot" aria-hidden="true"></span>Expand</span>
+    </div>
+  </div>
+</section>
+
+<!-- 05 BUSINESS IMPACT -->
+<section class="roi" id="impact">
+  <div class="wrap">
+    <h2 class="h2 h2--wide"><span class="sub">business_impact</span>AI isn’t valuable because it’s impressive. It’s valuable because of what it changes.</h2>
+    <p class="lead">The business case for AI comes down to leverage: recover time, increase output, move work faster, capture more revenue, and make better decisions.</p>
+    <div class="roi__grid roi__grid--three">
+      <article class="roi__card">
+        <span class="roi__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l2.5 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <p class="roi__label">Time recovered</p>
+        <h3>Fewer manual hours</h3>
+        <p>Automate repetitive admin, reporting, data entry, and system updates.</p>
+      </article>
+      <article class="roi__card">
+        <span class="roi__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 16V8m4.5 8V6m4.5 10V9m4.5 7v-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <p class="roi__label">Output</p>
+        <h3>More per employee</h3>
+        <p>Help teams research, respond, process information, and manage activity faster.</p>
+      </article>
+      <article class="roi__card">
+        <span class="roi__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13c3-6 11-6 14 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12 13v5M9 18h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="9" r="2" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <p class="roi__label">Speed</p>
+        <h3>Faster operations</h3>
+        <p>Move workflows automatically instead of waiting on inboxes, handoffs, and spreadsheets.</p>
+      </article>
+    </div>
+    <p class="roi__formula"><span class="roi__formula-mark" aria-hidden="true">∑</span> Time + output + speed + visibility = better operations</p>
+    <p class="roi__close">The right system should change a business metric — not simply add another piece of software.</p>
+  </div>
+</section>
+
+<!-- 06 WHO WE WORK WITH -->
+<section class="fit" id="who">
+  <div class="wrap">
+    <h2 class="h2 h2--wide"><span class="sub">who_we_work_with</span>Built for companies ready to operate differently.</h2>
+    <p class="lead">Your systems should scale with your business. Aeon is a strong fit when growth has created operational friction — repeated workflows, scattered data, manual upkeep, slow reporting, or disconnected software.</p>
+    <div class="opportunity__grid">
+      <div class="panel-card">
+        <p class="sol__kicker">
+          <span class="kicker-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.5 6.5l2.5 2.5M15 15l2.5 2.5M17.5 6.5 15 9M9 15l-2.5 2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+          Common signals
+        </p>
+        <ul class="pain">
+          <li>The same workflows repeat every day</li>
+          <li>Administrative work consumes valuable time</li>
+          <li>Teams work across disconnected platforms</li>
+          <li>CRM or reporting requires constant manual upkeep</li>
+          <li>Important information is scattered</li>
+          <li>Growth is outpacing internal systems</li>
+        </ul>
+      </div>
+      <div class="panel-card panel-card--accent">
+        <p class="sol__kicker">
+          <span class="kicker-ico kicker-ico--grad" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 12.5 10.5 16 17 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          Strong fit
+        </p>
+        <ul class="feat">
+          <li>You know AI could create an advantage</li>
+          <li>You have a process that should be automated</li>
+          <li>You need better visibility across the business</li>
+          <li>You want to improve existing systems before replacing them</li>
+          <li>You need a custom solution off-the-shelf software cannot provide</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fit__close">You do not need an AI roadmap before speaking with us. Finding the highest-leverage opportunities can be part of the engagement.</p>
+  </div>
+</section>
+
+<!-- 07 USE CASES -->
+<section class="cases" id="use-cases">
+  <div class="wrap">
+    <h2 class="h2 h2--wide"><span class="sub">use_cases</span>What could AI change inside your business?</h2>
+    <p class="lead">The best AI implementation doesn’t begin with technology. It begins with the business outcome.</p>
+    <div class="cases__grid">
+      <article class="case">
+        <span class="case__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 16l4-5 3 3 5-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h4v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3>Generate more revenue</h3>
+        <ul class="feat">
+          <li>Lead enrichment + qualification</li>
+          <li>Prospect research</li>
+          <li>Personalized outreach + follow-up</li>
+          <li>Pipeline + CRM automation</li>
+          <li>Proposal creation</li>
+        </ul>
+      </article>
+      <article class="case">
+        <span class="case__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8 16h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <h3>Reduce operating costs</h3>
+        <ul class="feat">
+          <li>Data entry + document processing</li>
+          <li>Reporting</li>
+          <li>Customer onboarding</li>
+          <li>Internal notifications</li>
+          <li>Administrative workflows</li>
+        </ul>
+      </article>
+    </div>
+    <ul class="chips" aria-label="Supporting outcomes">
+      <li><span class="chip-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 11V5m3.5 6V3.5M10 11V6.5m3.5 4.5V4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>Team speed</li>
+      <li><span class="chip-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="6" r="2.2" stroke="currentColor" stroke-width="1.4"/><path d="M3.5 13c1-2.2 2.8-3.3 4.5-3.3S11.5 10.8 12.5 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>Customer experience</li>
+      <li><span class="chip-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.2" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="8" r="1.6" fill="currentColor"/></svg></span>Understand your business</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 08 WHY AEON -->
+<section class="why" id="why-aeon">
+  <div class="wrap">
+    <h2 class="h2 h2--wide"><span class="sub">why_aeon</span>Your business isn’t generic. Your AI shouldn’t be either.</h2>
+    <p class="lead">Generic AI tools solve isolated tasks. Aeon takes a systems-level approach — connecting workflows, data, interfaces, and business logic into infrastructure built around your organization.</p>
+    <div class="compare">
+      <article class="compare__col">
+        <p class="compare__badge">Generic</p>
+        <h3>Generic AI software</h3>
+        <ul class="compare__list compare__list--mute">
+          <li><span class="compare__mark" aria-hidden="true">×</span>Built for thousands of companies</li>
+          <li><span class="compare__mark" aria-hidden="true">×</span>Requires employees to adapt</li>
+          <li><span class="compare__mark" aria-hidden="true">×</span>Lives in one isolated app</li>
+          <li><span class="compare__mark" aria-hidden="true">×</span>Uses generic workflows</li>
+          <li><span class="compare__mark" aria-hidden="true">×</span>Adds another subscription</li>
+          <li><span class="compare__mark" aria-hidden="true">×</span>Solves one part of the problem</li>
+        </ul>
+      </article>
+      <article class="compare__col compare__col--accent">
+        <p class="compare__badge compare__badge--accent">Aeon</p>
+        <h3>Aeon AI</h3>
+        <ul class="compare__list compare__list--yes">
+          <li><span class="compare__mark" aria-hidden="true">✓</span>Built around your organization</li>
+          <li><span class="compare__mark" aria-hidden="true">✓</span>Adapts to your workflows</li>
+          <li><span class="compare__mark" aria-hidden="true">✓</span>Connects across your systems</li>
+          <li><span class="compare__mark" aria-hidden="true">✓</span>Uses your business logic</li>
+          <li><span class="compare__mark" aria-hidden="true">✓</span>Becomes part of your infrastructure</li>
+          <li><span class="compare__mark" aria-hidden="true">✓</span>Solves the workflow end to end</li>
+        </ul>
+      </article>
+    </div>
+    <p class="why__close">We don’t give your business AI tools. We build AI into your business.</p>
+  </div>
+</section>
+
+<!-- 09 ONE INTELLIGENT WORKFLOW -->
+<section class="testi" id="possibility">
+  <div class="testi__card" style="background-image:url('assets/images/testimonials-bg.jpg')">
+    <div class="testi__left">
+      <h2 class="h2 h2--light"><span class="sub sub--light">the_possibility</span>Imagine your business running like this.</h2>
+      <p class="testi__intro">One workflow. No manual handoffs. The same model can apply to operations, support, finance, reporting, and internal knowledge.</p>
+      <ul class="hero__pillars hero__pillars--light">
+        <li>
+          <span class="pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="7" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="17" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M9.1 11.2 14.9 8.1M9.1 12.8l5.8 3.1" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <span class="pillar-copy">
+            <strong>Connected</strong>
+            <span>Every step shares the same data</span>
+          </span>
+        </li>
+        <li>
+          <span class="pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="pillar-copy">
+            <strong>Automated</strong>
+            <span>Work moves without manual copying</span>
+          </span>
+        </li>
+        <li>
+          <span class="pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <span class="pillar-copy">
+            <strong>Visible</strong>
+            <span>Leadership sees the impact in real time</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div class="testi__right">
+      <div class="quote quote--flow">
+        <div class="wf">
+          <div class="wf__trigger">
+            <span class="wf__trigger-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v10M8 7l4-4 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 14v3a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <span class="wf__trigger-label">Trigger</span>
+              <strong>New lead</strong>
+            </div>
+          </div>
+
+          <p class="wf__path" aria-label="Workflow stages">
+            <span>Research</span>
+            <span class="wf__path-sep" aria-hidden="true">→</span>
+            <span>Qualify</span>
+            <span class="wf__path-sep" aria-hidden="true">→</span>
+            <span>CRM</span>
+            <span class="wf__path-sep" aria-hidden="true">→</span>
+            <span>Respond</span>
+            <span class="wf__path-sep" aria-hidden="true">→</span>
+            <span>Route</span>
+            <span class="wf__path-sep" aria-hidden="true">→</span>
+            <span>Follow up</span>
+          </p>
+
+          <ol class="wf__steps">
+            <li>
+              <span class="wf__step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.6"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              <span>AI researches the company</span>
+            </li>
+            <li>
+              <span class="wf__step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 7h8M8 12h8M8 17h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.6"/></svg></span>
+              <span>Contact data is enriched</span>
+            </li>
+            <li>
+              <span class="wf__step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 12.5 10.5 16 17 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Opportunity fit is evaluated</span>
+            </li>
+            <li>
+              <span class="wf__step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              <span>CRM is updated automatically</span>
+            </li>
+            <li>
+              <span class="wf__step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 7h10l4 5-4 5H5V7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 10h5M8 14h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              <span>A personalized response is generated</span>
+            </li>
+            <li>
+              <span class="wf__step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.5-3.5 4-5 7-5s5.5 1.5 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              <span>The right salesperson is notified</span>
+            </li>
+            <li>
+              <span class="wf__step-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="5" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M5 10h14M10 5v14" stroke="currentColor" stroke-width="1.6"/></svg></span>
+              <span>Follow-up is scheduled</span>
+            </li>
+            <li>
+              <span class="wf__step-ico wf__step-ico--accent" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17V9l4 4 4-6 4 5 4-3v8H4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              <span>Dashboard updates in real time</span>
+            </li>
+          </ol>
+
+          <p class="wf__close">
+            <span class="wf__close-mark" aria-hidden="true">→</span>
+            One intelligent workflow.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="possibility-note">
+  <div class="wrap">
+    <a href="#strategy" class="btn btn--ghost">Find Your AI Opportunities
+      <svg class="ico-diag" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- 10 STRATEGY CALL -->
+<section class="strategy" id="strategy">
+  <div class="strategy__card">
+    <div class="wrap">
+      <h2 class="h2 h2--light"><span class="sub sub--light">strategy_call</span>Find your highest-leverage AI opportunities.</h2>
+      <p>You bring the business problem. We’ll help architect the solution. You don’t need another AI platform pitch — the first conversation is about how your business operates today, where friction is costing time or money, and what could realistically be automated.</p>
+
+      <form class="intake" action="#strategy" method="get">
+        <p class="sol__kicker sol__kicker--light">Short intake</p>
+        <div class="intake__grid">
+          <label class="intake__field">
+            <span>Full name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label class="intake__field">
+            <span>Work email</span>
+            <input type="email" name="email" placeholder="Email" required />
+          </label>
+          <label class="intake__field">
+            <span>Phone number</span>
+            <input type="tel" name="phone" placeholder="Best number" />
+          </label>
+          <label class="intake__field">
+            <span>Company</span>
+            <input type="text" name="company" placeholder="Company" required />
+          </label>
+          <label class="intake__field">
+            <span>Role</span>
+            <input type="text" name="role" placeholder="Title / role" />
+          </label>
+          <label class="intake__field">
+            <span>Website</span>
+            <input type="url" name="website" placeholder="Company URL" />
+          </label>
+          <label class="intake__field">
+            <span>Team size</span>
+            <select name="team_size">
+              <option value="">Select</option>
+              <option>1–10</option>
+              <option>11–50</option>
+              <option>51–200</option>
+              <option>201–1000</option>
+              <option>1000+</option>
+            </select>
+          </label>
+          <label class="intake__field">
+            <span>Industry</span>
+            <select name="industry">
+              <option value="">Select</option>
+              <option>Professional services</option>
+              <option>Technology</option>
+              <option>Healthcare</option>
+              <option>Finance</option>
+              <option>Retail / e‑commerce</option>
+              <option>Manufacturing</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="intake__field intake__field--full">
+            <span>Primary goal</span>
+            <select name="goal">
+              <option value="">Select</option>
+              <option>Save time</option>
+              <option>Grow revenue</option>
+              <option>Improve visibility</option>
+              <option>Automate a process</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="intake__field intake__field--full">
+            <span>Biggest bottleneck</span>
+            <textarea name="bottleneck" rows="3" placeholder="Short answer"></textarea>
+          </label>
+        </div>
+        <fieldset class="intake__interest">
+          <legend>What are you interested in?</legend>
+          <label><input type="checkbox" name="interest" value="agents" /> AI Agents</label>
+          <label><input type="checkbox" name="interest" value="automation" /> Workflow Automation</label>
+          <label><input type="checkbox" name="interest" value="crm" /> Custom CRM</label>
+          <label><input type="checkbox" name="interest" value="bi" /> Dashboards + BI</label>
+          <label><input type="checkbox" name="interest" value="internal" /> Internal AI Tools</label>
+          <label><input type="checkbox" name="interest" value="custom" /> Custom Software</label>
+          <label><input type="checkbox" name="interest" value="integrations" /> Integrations</label>
+          <label><input type="checkbox" name="interest" value="unsure" /> Not Sure Yet</label>
+        </fieldset>
+        <button class="btn btn--teal" type="submit">Book Your AI Strategy Call
+          <svg class="ico-arrow" viewBox="0 0 40 8" aria-hidden="true"><path d="M0 4h36M32 1l4 3-4 3" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        </button>
+      </form>
+
+      <p class="sol__kicker sol__kicker--light">What the first conversation is for</p>
+      <div class="strategy__grid">
+        <article>
+          <span class="strategy__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.6"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+          <h3>How your business works today</h3>
+          <p>Workflows, systems, bottlenecks, current technology.</p>
+        </article>
+        <article>
+          <span class="strategy__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4v16M8 8h6a3 3 0 0 1 0 6H8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Where time + money are lost</h3>
+          <p>Manual work, friction, repetitive processes.</p>
+        </article>
+        <article>
+          <span class="strategy__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>What can realistically be automated</h3>
+          <p>Where AI fits, where automation fits, where people stay involved.</p>
+        </article>
+        <article>
+          <span class="strategy__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 19V9l6-4 6 4v10" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 19v-5h4v5" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <h3>What the future state could look like</h3>
+          <p>Agents, software, integrations, dashboards, connected workflows.</p>
+        </article>
+      </div>
+      <ul class="chips chips--on-dark" aria-label="Common areas">
+        <li>Sales</li>
+        <li>Operations</li>
+        <li>Customer Support</li>
+        <li>Reporting</li>
+        <li>Administration</li>
+        <li>Internal Knowledge</li>
+        <li>Data</li>
+      </ul>
+      <p class="strategy__close">No technical spec required. No generic software pitch. Just a practical conversation about where AI can create leverage.</p>
+      <p class="strategy__note">A focused strategy call can help identify where the greatest leverage exists inside your business.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11 FAQ -->
+<section class="faq" id="faq">
+  <div class="faq__card">
+    <div class="wrap faq__grid">
+      <div class="faq__aside">
+        <img class="faq__deco" src="assets/images/vector-home.svg" alt="" />
+      </div>
+      <div class="faq__main">
+        <h2 class="h2"><span class="sub">FAQ</span>Questions before you book.</h2>
+        <div class="faq__list" id="faqList">
+          <div class="acc is-open">
+            <button class="acc__q" type="button">What exactly can Aeon automate?</button>
+            <div class="acc__a"><p>Repeatable digital workflows that can be reliably mapped and connected to the right systems — from lead handling and CRM updates to reporting, onboarding, documents, support, and multi-step operations.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" type="button">Do we need to know what AI solution we want?</button>
+            <div class="acc__a"><p>No. We can start with the problem, identify bottlenecks, and determine where AI or automation creates the most leverage.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" type="button">Can Aeon integrate with the software we already use?</button>
+            <div class="acc__a"><p>In many cases, yes. We can connect existing CRMs, databases, communication tools, productivity platforms, and internal systems where appropriate integrations are available.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" type="button">Do we have to replace our current CRM or software?</button>
+            <div class="acc__a"><p>Not necessarily. Often the best solution improves and connects what you already use. We recommend replacement only when the business case supports it.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" type="button">How custom are the solutions?</button>
+            <div class="acc__a"><p>Bespoke. The system is designed around your processes, users, data, integrations, and objectives — from focused automations to fully custom applications.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" type="button">Will AI replace employees?</button>
+            <div class="acc__a"><p>That is rarely the right starting point. We design the level of automation and human approval around the specific workflow.</p></div>
+          </div>
+          <div class="acc">
+            <button class="acc__q" type="button">How much does a custom AI system cost?</button>
+            <div class="acc__a"><p>Pricing depends on scope, complexity, integrations, infrastructure, and development requirements. The first step is understanding what you actually need.</p></div>
+          </div>
+        </div>
+        <a href="#strategy" class="btn btn--ghost faq__btn">Book a Strategy Call
+          <svg class="ico-diag" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+  <div class="ftr__card">
+    <div class="wrap ftr__grid ftr__grid--aeon">
+      <div class="ftr__brand">
+        <a href="#top"><img src="assets/images/logo-aeon.png" alt="Aeon AI Consulting" /></a>
+        <p class="ftr__tagline">Aeon AI<br />Bespoke AI systems for modern businesses.<br />Custom AI infrastructure built around your business.</p>
+          <a href="#strategy" class="btn btn--teal ftr__cta">Book a Strategy Call
+            <svg class="ico-arrow" viewBox="0 0 40 8" aria-hidden="true"><path d="M0 4h36M32 1l4 3-4 3" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+      </div>
+      <div class="ftr__col">
+        <h6>Navigate</h6>
+        <ul>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#why-aeon">Why Aeon</a></li>
+          <li><a href="#use-cases">Use Cases</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#strategy">Book a Strategy Call</a></li>
+        </ul>
+      </div>
+      <div class="ftr__col">
+        <h6>Company</h6>
+        <ul>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#strategy">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr__bottom">
+      <p>© Aeon AI Consulting. All rights reserved.</p>
+      <p><a href="#">Privacy Policy</a> · <a href="#">Terms</a></p>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="Scroll up"><i class="fas fa-chevron-up"></i></button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
